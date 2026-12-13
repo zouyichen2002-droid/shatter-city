@@ -67,6 +67,7 @@ const readme = `碎城 Shatter City v${pkg.version} 离线版
 
 如果卡顿，在主菜单把画质调到「流畅」。需要支持 WebGL2 的浏览器，有独立显卡更流畅。
 进度（任务星级、画质设置）保存在浏览器里。
+Windows 用户也可以在发布页下载 ShatterCity.exe：桌面版，双击就能玩，F11 全屏。
 
 源代码、更新和问题反馈：${pkg.homepage}
 开源协议：MIT，见 LICENSE.txt
