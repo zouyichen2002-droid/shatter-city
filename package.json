@@ -1,0 +1,28 @@
+{
+  "name": "shatter-city",
+  "version": "1.0.0",
+  "private": true,
+  "description": "碎城：浏览器里的第一人称城市破坏游戏。火箭筒、能被一块块炸碎的楼、结构坍塌、烟尘与火光，全部由代码程序化生成（Three.js）。",
+  "homepage": "https://github.com/zouyichen2002-droid/shatter-city",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zouyichen2002-droid/shatter-city.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "game",
+    "threejs",
+    "webgl",
+    "destruction",
+    "procedural",
+    "browser-game"
+  ],
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.170.0"
+  }
+}
